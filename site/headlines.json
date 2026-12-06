@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:47:47Z",
+  "updated": "2026-12-06T18:44:51Z",
   "note": "Maintained by scripts/update.py. Entries with manual:true are never touched except comments/pct.",
   "headlines": [
     {
@@ -8,7 +8,7 @@
       "img": "https://media.babylonbee.com/articles/6aeb878c09cf36aeb878c09cf4.jpg",
       "url": "https://babylonbee.com/news/millions-of-texans-seen-crossing-rio-grande-into-mexico",
       "comments": 62,
-      "pct": 62
+      "pct": 61
     },
     {
       "headline": "Fantasy Football Manager Spends Hours Carefully Deciding Who Will Score 45 Points On His Bench This Week",
